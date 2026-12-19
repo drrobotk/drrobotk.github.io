@@ -1,0 +1,27 @@
+# project
+_site
+.sass-cache
+.vagrant
+
+# general
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.csv
+*.ipynb
+*.pdf
+
+Gemfile.lock
+
+beautiful-jekyll-theme-*.gem
+ublog.sh
+gpull.sh
+gpush.sh
+jserve.sh
+# tool artifacts
+.playwright-mcp/
+.superpowers/
+
+# 3D upgrade screenshot artifacts
+site-3d-*.jpeg
+awwwards-3d-gallery.jpeg
