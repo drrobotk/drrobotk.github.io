@@ -220,13 +220,13 @@ I remain an active researcher in quantum gravity, publishing sole-author work on
 
 - **The warp factor of supersymmetric D = 11 near-horizon geometries: single-point rigidity, the Spin(7) perfect square, and global constraints** (Sole Author), *arXiv*, 2026, [*DOI: 10.48550/arXiv.2608.29879*](https://doi.org/10.48550/arXiv.2608.29879)
 - **A second rotational Killing field on gauged D = 5 vector-multiplet horizons, and a no-go for varying-moduli black rings** (Sole Author), *arXiv*, 2026, [*DOI: 10.48550/arXiv.2608.22509*](https://doi.org/10.48550/arXiv.2608.22509)
-- **Symmetry enhancement of Killing horizons in D = 6 supergravity** (Sole Author), *arXiv*, 2019, [*DOI: 10.48550/arXiv.1912.04249*](https://doi.org/10.48550/arXiv.1912.04249)
+- **Supersymmetric near-horizon geometries in D = 6 supergravity: Lichnerowicz theorems, index theory and symmetry enhancement** (Sole Author), *arXiv*, 2019 (revised 2026), [*DOI: 10.48550/arXiv.1912.04249*](https://doi.org/10.48550/arXiv.1912.04249)
 
 ### Peer-Reviewed Journal Articles
 
 - **Symmetry enhancement of extremal horizons in D = 5 supergravity** (Sole Author), *Classical and Quantum Gravity*, 2018, [*DOI: 10.1088/1361-6382/aac30c*](https://iopscience.iop.org/article/10.1088/1361-6382/aac30c)
-- **Dynamical symmetry enhancement near massive IIA horizons** (with J. Gutowski, U. Gran, G. Papadopoulos), *Classical and Quantum Gravity*, 2015, [*DOI: 10.1088/0264-9381/32/23/235004*](https://iopscience.iop.org/article/10.1088/0264-9381/32/23/235004)
-- **Dynamical symmetry enhancement near IIA horizons** (with J. Gutowski, U. Gran, G. Papadopoulos), *Journal of High Energy Physics*, 2015, [*DOI: 10.1007/JHEP06(2015)139*](https://link.springer.com/article/10.1007%2FJHEP06%282015%29139)
+- **Dynamical symmetry enhancement near massive IIA horizons** (with U. Gran, J. Gutowski, G. Papadopoulos), *Classical and Quantum Gravity*, 2015, [*DOI: 10.1088/0264-9381/32/23/235004*](https://iopscience.iop.org/article/10.1088/0264-9381/32/23/235004)
+- **Dynamical symmetry enhancement near IIA horizons** (with U. Gran, J. Gutowski, G. Papadopoulos), *Journal of High Energy Physics*, 2015, [*DOI: 10.1007/JHEP06(2015)139*](https://link.springer.com/article/10.1007%2FJHEP06%282015%29139)
 
 ### Theses
 

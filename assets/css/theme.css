@@ -2032,6 +2032,17 @@ body.light-mode code { background: #f1f5f9; color: #0284c7; border-color: #e2e8f
   overflow: hidden;
 }
 
+/* Publications page lists seven papers: keep it inside the fixed-height page */
+.book-page[data-page="4"] .publication-item {
+  padding: 0.7rem 1.1rem;
+  margin-bottom: 0.6rem;
+}
+.book-page[data-page="4"] .publication-item .card-title {
+  font-size: 0.95rem !important;
+  line-height: 1.35;
+  margin-bottom: 0.3rem !important;
+}
+
 /* Page-edge shadow — stacking depth cue */
 .book-page::after {
   content: '';
